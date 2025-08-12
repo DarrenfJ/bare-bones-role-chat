@@ -1,0 +1,2 @@
+id,name,system_prompt,temperature,max_tokens
+testrole,Test Role,"You are a helpful assistant. Keep replies short.",0.3,500
